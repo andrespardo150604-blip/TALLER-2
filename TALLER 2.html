@@ -1,0 +1,976 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="JOSE ANDRES PARDO GUTIERREZ NASLY DANIELA TRUJILLO BOCANEGRA">
+
+<title>TABLAS</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="TALLER 2_files/libs/clipboard/clipboard.min.js"></script>
+<script src="TALLER 2_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="TALLER 2_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="TALLER 2_files/libs/quarto-html/popper.min.js"></script>
+<script src="TALLER 2_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="TALLER 2_files/libs/quarto-html/anchor.min.js"></script>
+<link href="TALLER 2_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="TALLER 2_files/libs/quarto-html/quarto-syntax-highlighting-ff73747157bea4a22cb1ab1a769f836e.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="TALLER 2_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="TALLER 2_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="TALLER 2_files/libs/bootstrap/bootstrap-70c609ab7fc4473d76c6a6d691953e96.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<style>html{ scroll-behavior: smooth; }</style>
+<style>
+
+      .quarto-title-block .quarto-title-banner {
+        background: #33bdbd;
+      }
+</style>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="quarto-light">
+
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-page-left">
+      <h1 class="title">TABLAS</h1>
+            <p class="subtitle lead">TALLER_2</p>
+                      </div>
+  </div>
+    
+  <div class="quarto-title-meta-author column-page-left">
+    <div class="quarto-title-meta-heading">Autor/a</div>
+    <div class="quarto-title-meta-heading">Afiliación</div>
+    
+      <div class="quarto-title-meta-contents">
+      <p class="author">JOSE ANDRES PARDO GUTIERREZ<br>NASLY DANIELA TRUJILLO BOCANEGRA </p>
+    </div>
+    <div class="quarto-title-meta-contents">
+          <p class="affiliation">
+              <a href="https://www.esa.edu.co/">
+              ESCUELA SUPERIOR DE ADMINISTRACION PUBLICA
+              </a>
+            </p>
+        </div>
+    </div>
+
+  <div class="quarto-title-meta column-page-left">
+
+        
+      <div>
+      <div class="quarto-title-meta-heading">Fecha de publicación</div>
+      <div class="quarto-title-meta-contents">
+        <p class="date">18 de mayo de 2026</p>
+      </div>
+    </div>
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="page-columns page-rows-contents page-layout-full">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Tabla de contenidos</h2>
+   
+  <ul>
+  <li><a href="#cargar-paquetes" id="toc-cargar-paquetes" class="nav-link active" data-scroll-target="#cargar-paquetes"><span class="header-section-number">1</span> .Cargar paquetes</a></li>
+  <li><a href="#introducción" id="toc-introducción" class="nav-link" data-scroll-target="#introducción"><span class="header-section-number">2</span> <strong># Introducción</strong></a></li>
+  <li><a href="#base-de-datos" id="toc-base-de-datos" class="nav-link" data-scroll-target="#base-de-datos"><span class="header-section-number">3</span> Base de Datos</a></li>
+  </ul>
+</nav>
+</div>
+<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
+
+
+
+
+
+<div style="position: absolute; top: 10px; right: 10px;">
+  <img src="Logo_esap.png" alt="Logo Universidad del Tolima" style="width: 150px; height: auto;">
+</div>
+<style type="text/css">
+  body {
+    font-size: 130%;
+    text-align: justify;
+  }
+</style>
+<section id="cargar-paquetes" class="level1" data-number="1">
+<h1 data-number="1"><span class="header-section-number">1</span> .Cargar paquetes</h1>
+<div class="cell" data-layout-align="center">
+<details class="code-fold">
+<summary>Ver código</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>ipak <span class="ot">&lt;-</span> <span class="cf">function</span>(pkg){</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Definir repositorio CRAN (evita el error del mirror)</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">options</span>(<span class="at">repos =</span> <span class="fu">c</span>(<span class="at">CRAN =</span> <span class="st">"https://cloud.r-project.org"</span>))</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Identificar paquetes instalados</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>  installed <span class="ot">&lt;-</span> <span class="fu">rownames</span>(<span class="fu">installed.packages</span>())</span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Identificar paquetes faltantes</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>  new.pkg <span class="ot">&lt;-</span> <span class="fu">setdiff</span>(pkg, installed)</span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Instalar paquetes faltantes</span></span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span>(<span class="fu">length</span>(new.pkg) <span class="sc">&gt;</span> <span class="dv">0</span>){</span>
+<span id="cb1-14"><a href="#cb1-14" aria-hidden="true" tabindex="-1"></a>    <span class="fu">install.packages</span>(new.pkg, <span class="at">dependencies =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb1-15"><a href="#cb1-15" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb1-16"><a href="#cb1-16" aria-hidden="true" tabindex="-1"></a>  </span>
+<span id="cb1-17"><a href="#cb1-17" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Cargar paquetes sin mostrar mensajes</span></span>
+<span id="cb1-18"><a href="#cb1-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">invisible</span>(<span class="fu">lapply</span>(pkg, <span class="cf">function</span>(p){</span>
+<span id="cb1-19"><a href="#cb1-19" aria-hidden="true" tabindex="-1"></a>    <span class="fu">suppressPackageStartupMessages</span>(</span>
+<span id="cb1-20"><a href="#cb1-20" aria-hidden="true" tabindex="-1"></a>      <span class="fu">library</span>(p, <span class="at">character.only =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb1-21"><a href="#cb1-21" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb1-22"><a href="#cb1-22" aria-hidden="true" tabindex="-1"></a>  }))</span>
+<span id="cb1-23"><a href="#cb1-23" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb1-24"><a href="#cb1-24" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-25"><a href="#cb1-25" aria-hidden="true" tabindex="-1"></a><span class="co"># Crear la lista de los paquetes a utilizar</span></span>
+<span id="cb1-26"><a href="#cb1-26" aria-hidden="true" tabindex="-1"></a>packages <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"tidyverse"</span>, <span class="st">"kableExtra"</span>, <span class="st">"psych"</span>, <span class="st">"readxl"</span>)</span>
+<span id="cb1-27"><a href="#cb1-27" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-28"><a href="#cb1-28" aria-hidden="true" tabindex="-1"></a><span class="co"># Instalar y cargar los paquetes del listado anterior</span></span>
+<span id="cb1-29"><a href="#cb1-29" aria-hidden="true" tabindex="-1"></a><span class="fu">ipak</span>(packages)</span></code></pre></div><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></div>
+</details>
+</div>
+<hr>
+</section>
+<section id="introducción" class="level1" data-number="2">
+<h1 data-number="2"><span class="header-section-number">2</span> <strong># Introducción</strong></h1>
+<p>Las tablas de frecuencia constituyen una herramienta fundamental de la estadística descriptiva, ya que permiten organizar, resumir e interpretar conjuntos de datos de manera estructurada.</p>
+<p>Cuando el análisis se realiza sobre una sola variable se utilizan las <strong>tablas de frecuencia univariadas</strong>. Cuando el objetivo es estudiar la relación entre dos variables, se emplean las <strong>tablas de contingencia</strong> o tablas de doble entrada.</p>
+<p>Estas herramientas son ampliamente utilizadas en:</p>
+<ul>
+<li><p>Estadística aplicada</p></li>
+<li><p>Investigación científica</p></li>
+<li><p>Ciencia de datos</p></li>
+<li><p>Inteligencia de negocios</p></li>
+<li><p>Estudios financieros</p></li>
+<li><p>Ciencias sociales</p></li>
+</ul>
+<p><strong>Tablas de Frecuencia de una Variable</strong></p>
+<p>Definición</p>
+<p>Una tabla de frecuencia es una representación ordenada de los valores de una variable estadística y del número de veces que aparece cada uno de ellos dentro de un conjunto de datos.</p>
+<p>Objetivos de las Tablas de Frecuencia</p>
+<p>Las tablas de frecuencia permiten:</p>
+<ul>
+<li><p>Organizar grandes volúmenes de información.</p></li>
+<li><p>Resumir datos estadísticos.</p></li>
+<li><p>Detectar tendencias y patrones.</p></li>
+<li><p>Facilitar la interpretación de los datos.</p></li>
+<li><p>Construir gráficos estadísticos.</p></li>
+<li><p>Servir como base para análisis inferenciales.</p></li>
+</ul>
+<p><strong>Tipos de Variables</strong></p>
+<p><strong>Variables cualitativas</strong></p>
+<p>Representan categorías o atributos.</p>
+<p>Ejemplos:</p>
+<ul>
+<li><p>Género</p></li>
+<li><p>Estado civil</p></li>
+<li><p>Nivel educativo</p></li>
+</ul>
+<p><strong>Variables cuantitativas discretas</strong></p>
+<p>Toman valores enteros.</p>
+<p>Ejemplos:</p>
+<ul>
+<li><p>Número de hijos</p></li>
+<li><p>Cantidad de vehículos</p></li>
+</ul>
+<p><strong>Variables cuantitativas continuas</strong></p>
+<p>Pueden tomar cualquier valor dentro de un intervalo.</p>
+<p>Ejemplos:</p>
+<ul>
+<li><p>Peso</p></li>
+<li><p>Estatura</p></li>
+<li><p>Ingresos</p></li>
+</ul>
+<p>Componentes de una Tabla de Frecuencia</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Elemento</th>
+<th>Símbolo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<div class="line-block">Frecuencia absoluta | fifi​ | Número de veces que aparece un valor |</div>
+<div class="line-block">Frecuencia absoluta acumulada | FiFi​ | Suma acumulada de frecuencias |&nbsp; Frecuencia relativa | hihi​ | Proporción respecto al total |&nbsp; Frecuencia relativa acumulada | HiHi​ | Suma acumulada de frecuencias relativas |&nbsp; Frecuencia porcentual | %% | Frecuencia expresada en porcentaje |</div>
+<p><strong>Tipos de Frecuencias y Fórmulas</strong></p>
+<p><strong>Frecuencia Absoluta</strong></p>
+<p>Representa el número de veces que aparece un valor.</p>
+<p>Fórmula Nueva</p>
+<p><span class="math display">
+f_i = \text{Número de observaciones del valor } i
+</span></p>
+<p><strong>Frecuencia Absoluta Acumulada</strong></p>
+<p>Corresponde a la suma progresiva de las frecuencias absolutas.</p>
+<p>Fórmula</p>
+<p><span class="math display">
+F_i = \sum_{j=1}^{i} f_j
+</span></p>
+<p><strong>Frecuencia Relativa</strong></p>
+<p>Representa la proporción de observaciones respecto al total.</p>
+<p>Fórmula</p>
+<p><span class="math display">
+h_i = \frac{f_i}{N}
+</span></p>
+<p>Donde:</p>
+<p><span class="math display">
+\begin{aligned}
+f_i &amp;: \text{frecuencia absoluta} \\
+N &amp;: \text{total de observaciones}
+\end{aligned}
+</span></p>
+<p><strong>Frecuencia Relativa Acumulada</strong></p>
+<p>Representa la suma acumulada de las frecuencias relativas.</p>
+<p>Fórmula</p>
+<p><span class="math display">
+H_i = \sum_{j=1}^{i} h_j
+</span></p>
+<p><strong>Frecuencia Porcentual</strong></p>
+<p>Expresa la frecuencia relativa en porcentaje.</p>
+<p>Fórmula</p>
+<p><span class="math display">
+\%_i = h_i \times 100
+</span></p>
+<p>o equivalentemente:</p>
+<p><span class="math display">
+\%_i = \frac{f_i}{N} \times 100
+</span></p>
+<p>Distribución de Frecuencias Agrupadas</p>
+<p>Cuando los datos son numerosos o continuos, se agrupan en intervalos de clase. Rango</p>
+<p>Representa la diferencia entre el valor máximo y mínimo:</p>
+<p>Fórmula</p>
+<p><span class="math display">
+R = X_{\max} - X_{\min}
+</span></p>
+<p>La regla de Sturges permite estimar el número de intervalos.</p>
+<p>Fórmula:</p>
+<p><span class="math display">
+k = 1 + 3.322 \log_{10}(N)
+</span></p>
+<p>Donde:</p>
+<p><span class="math display">
+\begin{aligned}
+k &amp;: \text{número de clases} \\
+N &amp;: \text{número de observaciones}
+\end{aligned}
+</span></p>
+<p>Amplitud de Clase</p>
+<p>Representa el tamaño de cada intervalo.</p>
+<p>Fórmula</p>
+<p><span class="math display">
+A = \frac{R}{k}
+</span></p>
+<p>Donde:</p>
+<p><span class="math display">
+\begin{aligned}
+A &amp;: \text{amplitud} \\
+R &amp;: \text{rango} \\
+k &amp;: \text{número de clases}
+\end{aligned}
+</span></p>
+<p>Variable: Número de hijos en 20 familias.</p>
+<p>Datos:</p>
+<p>1,2,2,3,1,0,2,1,3,2,1,0,2,4,1,2,3,1,2,1</p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Número de hijos</th>
+<th style="text-align: right;">(f_i)</th>
+<th style="text-align: right;">(F_i)</th>
+<th style="text-align: right;">(h_i)</th>
+<th style="text-align: right;">(%)</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+<div class="line-block">0 | 2 | 2 | 0.10 | 10% |<br>
+1 | 7 | 9 | 0.35 | 35% |<br>
+2 | 7 | 16 | 0.35 | 35% |<br>
+3 | 3 | 19 | 0.15 | 15% |<br>
+4 | 1 | 20 | 0.05 | 5% |<br>
+<strong>Total</strong> | <strong>20</strong> | | <strong>1.00</strong> | <strong>100%</strong> |</div>
+<p>Interpretación de la Tabla</p>
+<ul>
+<li><p>El mayor número de familias tiene entre 1 y 2 hijos.</p></li>
+<li><p>El 35% de las familias tiene 1 hijo.</p></li>
+<li><p>El 35% de las familias tiene 2 hijos.</p></li>
+<li><p>Solo el 5% tiene 4 hijos.</p></li>
+</ul>
+<p><strong>Tablas de Contingencia</strong></p>
+<p>Definición</p>
+<p>Las tablas de contingencia son herramientas estadísticas utilizadas para analizar simultáneamente dos variables y estudiar la relación o asociación entre ellas.</p>
+<p>También se conocen como:</p>
+<ul>
+<li><p>Tablas cruzadas</p></li>
+<li><p>Tablas de doble entrada</p></li>
+<li><p>Cross-tabulation</p></li>
+</ul>
+<p>Objetivos de las Tablas de Contingencia</p>
+<p>Las tablas de contingencia permiten:</p>
+<ul>
+<li><p>Analizar relaciones entre variables.</p></li>
+<li><p>Comparar distribuciones.</p></li>
+<li><p>Identificar asociaciones estadísticas.</p></li>
+<li><p>Aplicar pruebas de independencia.</p></li>
+<li><p>Evaluar comportamiento conjunto de variables.</p></li>
+</ul>
+<p>Estructura General</p>
+<p>Supóngase:</p>
+<p><span class="math display">
+\begin{aligned}
+A &amp;: \text{variable con } r \text{ categorías} \\
+B &amp;: \text{variable con } c \text{ categorías}
+\end{aligned}
+</span></p>
+<p>La estructura general es:</p>
+<p>Variable A / Variable B | B1 | B2 | B3 | Total | |————————-|———-|———-|———-|———-|</p>
+<div class="line-block">(A_1) | (f_{11}) | (f_{12}) | (f_{13}) | (f_{1.}) |<br>
+(A_2) | (f_{21}) | (f_{22}) | (f_{23}) | (f_{2.}) |<br>
+(A_3) | (f_{31}) | (f_{32}) | (f_{33}) | (f_{3.}) |<br>
+<strong>Total</strong> | (f_{.1}) | (f_{.2}) | (f_{.3}) | (N) |</div>
+<p><strong>Tipos de Frecuencias en Tablas de Contingencia</strong></p>
+<p><strong>Frecuencia Absoluta Conjunta</strong></p>
+<p>Representa el número de individuos que presentan simultáneamente dos características.</p>
+<p>Fórmula</p>
+<p><span class="math display">
+f_{ij}
+</span></p>
+<p>Donde:</p>
+<p><span class="math display">
+\begin{aligned}
+i &amp;: \text{categoría de la variable } A \\
+j &amp;: \text{categoría de la variable } B
+\end{aligned}
+</span></p>
+<p><strong>Frecuencia Marginal</strong></p>
+<p>Representa los totales por filas y columnas.</p>
+<p>Totales por filas</p>
+<p><span class="math display">
+f_{i.} = \sum_{j=1}^{c} f_{ij}
+</span></p>
+<p>Totales por columnas</p>
+<p><span class="math display">
+f_{.j} = \sum_{i=1}^{r} f_{ij}
+</span> <strong>Frecuencia Relativa Conjunta</strong></p>
+<p>Representa la proporción conjunta respecto al total.</p>
+<p>Fórmula</p>
+<p><span class="math display">
+h_{ij} = \frac{f_{ij}}{N}
+</span></p>
+<p><strong>Frecuencia Relativa Marginal</strong></p>
+<p>Por filas</p>
+<p><span class="math display">
+h_{i.} = \frac{f_{i.}}{N}
+</span></p>
+<p>Por columnas</p>
+<p><span class="math display">
+h_{.j} = \frac{f_{.j}}{N}
+</span></p>
+<p><strong>Frecuencia Condicional</strong></p>
+<p>Permite analizar una variable condicionada por otra.</p>
+<p>Condicionada por filas</p>
+<p><span class="math display">
+h_{j/i} = \frac{f_{ij}}{f_{i.}}
+</span></p>
+<p>Condicionada por columnas</p>
+<p><span class="math display">
+h_{i/j} = \frac{f_{ij}}{f_{.j}}
+</span></p>
+<p>Ejemplo de Tabla de Contingencia</p>
+<p>Relación entre género y preferencia deportiva.</p>
+<div class="line-block">Género / Deporte | Fútbol | Baloncesto | Voleibol | Total |</div>
+<p>|——————|——–|————|———-|——-|</p>
+<div class="line-block">Masculino | 30 | 10 | 5 | 45 |</div>
+<div class="line-block">Femenino | 15 | 20 | 20 | 55 |</div>
+<div class="line-block">Total | 45 | 30 | 25 | 100 |</div>
+<p>Interpretación de la Tabla</p>
+<ul>
+<li><p>El 30% del total corresponde a hombres que prefieren fútbol.</p></li>
+<li><p>El 20% corresponde a mujeres que prefieren voleibol.</p></li>
+<li><p>El deporte con mayor preferencia general es fútbol.</p></li>
+<li><p>Existe posible asociación entre género y preferencia deportiva.</p></li>
+</ul>
+<p>Probabilidades Asociadas</p>
+<p>Probabilidad Marginal</p>
+<p>Fórmulas</p>
+<p><span class="math display">
+P(A_i) = \frac{f_{i.}}{N}
+</span> <span class="math display">
+P(B_j) = \frac{f_{.j}}{N}
+</span> Probabilidad Conjunta</p>
+<p>Fórmula</p>
+<p><span class="math display">
+P(A_i \cap B_j) = \frac{f_{ij}}{N}
+</span></p>
+<p>Probabilidad Condicional</p>
+<p>Fórmula</p>
+<p><span class="math display">
+P(A_i \mid B_j) = \frac{f_{ij}}{f_{.j}}
+</span></p>
+<p>Prueba Chi-Cuadrado de Independencia</p>
+<p>Las tablas de contingencia permiten evaluar si existe relación estadísticamente significativa entre dos variables.</p>
+<p>Hipótesis</p>
+<p>Hipótesis nula</p>
+<p><span class="math display">
+H_0 : \text{Las variables son independientes}
+</span></p>
+<p>Hipótesis alternativa</p>
+<p><span class="math display">
+H_1 : \text{Las variables están asociadas}
+</span></p>
+<p>Estadístico Chi-Cuadrado</p>
+<p>Fórmula</p>
+<p><span class="math display">
+\chi^2 = \sum \frac{(O_{ij} - E_{ij})^2}{E_{ij}}
+</span></p>
+<p>Donde:</p>
+<p><span class="math display">
+\begin{aligned}
+O_{ij} &amp;: \text{frecuencia observada} \\
+E_{ij} &amp;: \text{frecuencia esperada}
+\end{aligned}
+</span></p>
+<p>Frecuencia Esperada</p>
+<p>Fórmula</p>
+<p><span class="math display">
+E_{ij} = \frac{f_{i.} f_{.j}}{N}
+</span></p>
+<p>Importancia en el Análisis de Datos</p>
+<p>Las tablas de frecuencia y las tablas de contingencia son fundamentales en el análisis exploratorio de datos (EDA), ya que permiten:</p>
+<ul>
+<li><p>Detectar patrones.</p></li>
+<li><p>Identificar relaciones.</p></li>
+<li><p>Resumir información compleja.</p></li>
+<li><p>Facilitar la toma de decisiones.</p></li>
+<li><p>Apoyar modelos estadísticos y predictivos.</p></li>
+</ul>
+<p>Estas herramientas son ampliamente utilizadas en estadística aplicada, minería de datos, machine learning e inteligencia de negocios.</p>
+<p>Las tablas de frecuencia permiten describir y resumir el comportamiento de una variable estadística mediante distintos tipos de frecuencias y medidas descriptivas.</p>
+<p>Las tablas de contingencia amplían el análisis al estudiar simultáneamente dos variables, permitiendo identificar relaciones y asociaciones estadísticas entre ellas.</p>
+<p>Ambas herramientas constituyen la base del análisis estadístico descriptivo y son esenciales en cualquier proceso de análisis de datos e investigación científica.</p>
+</section>
+<section id="base-de-datos" class="level1" data-number="3">
+<h1 data-number="3"><span class="header-section-number">3</span> Base de Datos</h1>
+<p>sector &lt;- read_excel(“Datos/sector.xlsx”)</p>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            // default icon
+            link.classList.add("external");
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+<script src="TALLER 2_files/libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
