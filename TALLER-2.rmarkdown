@@ -1,5 +1,5 @@
 ---
-title: "TABLAS"  # Título principal del documento
+title: "DISTRIBUCIONES DE FRECUENCIAS"  # Título principal del documento
 subtitle: "TALLER_2"  # Subtítulo del documento
 date: today  # Fecha actual en formato español
 author:  # Información sobre los autores
@@ -94,7 +94,7 @@ ipak(packages)
 
 ------------------------------------------------------------------------
 
-# **\# Introducción**
+# **Introducción**
 
 Las tablas de frecuencia constituyen una herramienta fundamental de la estadística descriptiva, ya que permiten organizar, resumir e interpretar conjuntos de datos de manera estructurada.
 
@@ -578,4 +578,5 @@ Ambas herramientas constituyen la base del análisis estadístico descriptivo y 
 # Base de Datos
 
 sector <- read_excel("Datos/sector.xlsx")
+
 
